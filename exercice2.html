@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculatrice</title>
+    <script>
+        function calculer()
+        {
+            var x=Number(document.getElementById('val1').value);
+            var y=Number(document.getElementById('val2').value);
+            if(document.getElementById('c1).cheked'))
+                alert(x+y);
+            else if(document.getElementById('c2').cheked)
+                alert(x-y);
+            else if(document.getElementById('c3').cheked)
+                if(y!=0)
+                alert(x/y);
+            else
+                alert("impos !! division par 0");
+        }
+    </script>
+
+</head>
+<body>
+    <form>
+    valeur 1:<input type="text" id="val1">
+    valeur 2:<input type="text" id="val2">
+    <h3>opérateurs : </h3>
+    <input type="radio" id="c1" name="choix" cheked >addition <br/>
+    <input type="radio" id="c2" name="choix" >soustarction <br/>
+    <input type="radio" id="c3" name="choix" >dévision <br/>
+    <input type="radio" id="c4" name="choix" >multiplication <br/>
+    <br/>
+    <input type="button" value="calculer" onclick="calculer()">
+    <input type="reset" value="annuler">
+
+    </form>
+    
+</body>
+</html>

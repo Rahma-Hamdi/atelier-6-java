@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function majuscule()
+        {
+            np=document.getElementById('np').value;
+            npmaj=np.toUppercase()
+        }
+        function longeur()
+        {
+            np=document.getElementById('np').value;
+            document.getElementById('nc').value=np.length;
+        }
+        function affiche(msg)
+        {
+            document.getElementById('status').value=msg;
+
+        }
+    </script>
+</head>
+<body>
+    <form>
+
+        <p> nom & prenom : </p>
+        <input type="text" id="np"onblur="affiche('vous etes le bien venu')"  onchange="majuscule()" onfocus="affiche('saisissez votre nom et prenom')"onkeyup="longeur()" >
+        <p>nombre de caractére tapés:
+            <input id="nc" readonly="readonly" size="3" type ="text" value ="0">
+        </p>
+        <p class="remarque">etat
+            <input id="status" readonly=""readonly" size="80" type ="text">
+        </p>
+    </form>
+</body>
+</html>

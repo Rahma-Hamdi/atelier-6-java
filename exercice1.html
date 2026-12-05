@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <script>
+        function affiche(url,t){
+            document.getElementById("im").src=url;
+            document.getElementById("t1").value=t;
+        }
+    </script>
+</head>
+<body>
+    <form>
+        <input type="radio" name="choix" cheked onclick="affiche('poster.jpg','j ai 4 pattes' )">chien <br>
+        <input type="radio" name="choix" onclick="affiche('homme.jpg' ,'j ai des plumes')">oiseau <br>
+        <input type="radio" name="choix" onclick="affiche('sanfrancisco.gif' , 'j ai des ailes')">papillon<br>
+        <br><br>
+        <img id="im" src="images/homme.jpg"> <br>
+        <input type="text" id="t1">
+    </form>
+    
+</body>
+</html>
